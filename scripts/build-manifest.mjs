@@ -296,7 +296,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-stationery-landing",
-  name: { ar: "مجموعة القرطاسية", en: "Stationery" },
+  name: { ar: "مجموعة القرطاسية", en: "Saji Stationery" },
   description: {
     ar: "صفحتا هبوط لمتاجر القرطاسية. دفتر تعرض الدفتر واسمك على الغلاف وأنواع الورق وألوان الحبر وقائمة المدرسة والصندوق، وقلم تختصر الطريق إلى القائمة المدرسية والصندوق والآراء.",
     en: "Two landing pages for stationery stores. Daftar shows the notebook, a named cover, paper types, ink colours, a school list and the box. Qalam goes straight to the school list, the box and reviews.",
