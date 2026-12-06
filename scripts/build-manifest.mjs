@@ -181,6 +181,19 @@ const components = [
     ],
   },
   {
+    title: "لوحة الفيديو (ريلز)",
+    icon: "sicon-image",
+    name: "desk-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["على اللوحة", "Pinned up"], title: ["مقاطع من مكاتب عملائنا", "Clips from our customers' desks"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/5191394/5191394-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5191394/pexels-photo-5191394.jpeg?auto=compress&cs=tinysrgb&w=600", ["أول صفحة", "The first page"], ["دفتر مسطّر", "Lined notebook"], ["اختر الورق", "Pick the paper"], "#paper"],
+        ["https://videos.pexels.com/video-files/6143546/6143546-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/6143546/pexels-photo-6143546.jpeg?auto=compress&cs=tinysrgb&w=600", ["تجربة القلم", "Testing the pen"], ["حبر ٠٫٥ ملم", "0.5 mm ink"], ["الأقلام", "Pens"], "#ink"],
+        ["https://videos.pexels.com/video-files/6186809/6186809-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6186809/pexels-photo-6186809.jpeg?auto=compress&cs=tinysrgb&w=600", ["مخطط الأسبوع", "The weekly plan"], ["ورق منقّط", "Dotted paper"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/6929080/6929080-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6929080/pexels-photo-6929080.jpeg?auto=compress&cs=tinysrgb&w=600", ["ملاحظات المذاكرة", "Study notes"], ["قائمة المدرسة", "School list"], ["القائمة", "The list"], "#school"],
+      ] }),
+  },
+  {
     title: "أسئلة الدفتر",
     icon: "sicon-help",
     name: "desk-faq",
@@ -249,6 +262,13 @@ const components = [
     }),
   },
   {
+    title: "الورقة اللاصقة للخصم (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "desk-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["لا تنسَ!", "Don't forget!"], title: ["خصم العودة للمدارس", "Back-to-school discount"], text: ["الصق الكود عند الدفع على أي قائمة مدرسية أو صندوق.", "Paste the code at checkout on any school list or box."], percent: ["٢٥٪", "25%"], code: "SCHOOL25", note: ["حتى نهاية الأسبوع الأول من الدراسة.", "Until the end of the first school week."], button: ["جهّز القائمة", "Build the list"], image: IMG.flat2 }),
+  },
+  {
     title: "فوتر الدفتر",
     icon: "sicon-store",
     name: "notebook-footer",
@@ -265,26 +285,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن طلبي", "Hello, I have a question about my order"],
       waBg: "#c9f2c7", waInk: "#22223b", topBg: "#ffc9d6", topInk: "#22223b",
     }),
-  },
-  {
-    title: "لوحة الفيديو (ريلز)",
-    icon: "sicon-image",
-    name: "desk-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["على اللوحة", "Pinned up"], title: ["مقاطع من مكاتب عملائنا", "Clips from our customers' desks"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/5191394/5191394-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5191394/pexels-photo-5191394.jpeg?auto=compress&cs=tinysrgb&w=600", ["أول صفحة", "The first page"], ["دفتر مسطّر", "Lined notebook"], ["اختر الورق", "Pick the paper"], "#paper"],
-        ["https://videos.pexels.com/video-files/6143546/6143546-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/6143546/pexels-photo-6143546.jpeg?auto=compress&cs=tinysrgb&w=600", ["تجربة القلم", "Testing the pen"], ["حبر ٠٫٥ ملم", "0.5 mm ink"], ["الأقلام", "Pens"], "#ink"],
-        ["https://videos.pexels.com/video-files/6186809/6186809-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6186809/pexels-photo-6186809.jpeg?auto=compress&cs=tinysrgb&w=600", ["مخطط الأسبوع", "The weekly plan"], ["ورق منقّط", "Dotted paper"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/6929080/6929080-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6929080/pexels-photo-6929080.jpeg?auto=compress&cs=tinysrgb&w=600", ["ملاحظات المذاكرة", "Study notes"], ["قائمة المدرسة", "School list"], ["القائمة", "The list"], "#school"],
-      ] }),
-  },
-  {
-    title: "الورقة اللاصقة للخصم (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "desk-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["لا تنسَ!", "Don't forget!"], title: ["خصم العودة للمدارس", "Back-to-school discount"], text: ["الصق الكود عند الدفع على أي قائمة مدرسية أو صندوق.", "Paste the code at checkout on any school list or box."], percent: ["٢٥٪", "25%"], code: "SCHOOL25", note: ["حتى نهاية الأسبوع الأول من الدراسة.", "Until the end of the first school week."], button: ["جهّز القائمة", "Build the list"], image: IMG.flat2 }),
   },
 ];
 
