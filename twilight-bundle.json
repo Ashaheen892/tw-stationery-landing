@@ -13,7 +13,7 @@
         "url": "https://saji-tech.com/"
     },
     "author_email": "sajispprt@gmail.com",
-    "support_url": "https://saji-tech.com/",
+    "support_url": "https://github.com/Ashaheen892/tw-stationery-landing",
     "repository": "https://github.com/Ashaheen892/tw-stationery-landing",
     "features": [
         "landing-page-templates"
@@ -3546,18 +3546,18 @@
             "path": "templates.daftar",
             "category_id": 1055372422,
             "primary_color": "#e63946",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/xsj7pqifyxt6/daftar",
-            "is_default": true
+            "thumbnail": "templates-thumbs/a1e789bf-6872-48e8-bd44-f4bf824535dc.jpg",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/xsj7pqifyxt6/daftar"
         },
         {
             "id": "15c074d5-2589-4e60-bfe7-5de77db69807",
             "path": "templates.qalam",
             "category_id": 1055372422,
             "primary_color": "#2b6cb0",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/xsj7pqifyxt6/qalam",
-            "is_default": false
+            "thumbnail": "templates-thumbs/15c074d5-2589-4e60-bfe7-5de77db69807.jpg",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/xsj7pqifyxt6/qalam"
         }
     ]
 }
