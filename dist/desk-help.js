@@ -102,9 +102,6 @@ const LIGHT = "--ink:#22223b; --ink-soft:#44445e; --muted:#85859a; --line:#e6e0d
 html[data-lp-editing="0"] .qr-empty, html[data-lp-editing="0"] .qr-hint { display: none !important; }
 .qr-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.qr-host) { background: #fbf8f1; }
-html.qr-mode-light { ${LIGHT} }
-html.qr-mode-dark { ${DARK} }
-html.qr-mode-dark body:has(.qr-host) { background: #15161e; }
 .component-card:has(> .qr-host:not(:empty)) { min-height: 0; }
 .qr-root {
   ${LIGHT}
@@ -113,13 +110,8 @@ html.qr-mode-dark body:has(.qr-host) { background: #15161e; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--qr-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.qr-kit-font .qr-root { --display:'Vibes', cursive; --sans:'Fustat', system-ui, sans-serif; font-family: var(--sans); }
 .qr-root.qr-light { ${LIGHT} }
-.qr-root.qr-dark, html.qr-mode-dark .qr-root.qr-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.qr-mode-light) body:has(.qr-host) { background: #15161e; }
-  html:not(.qr-mode-light) .qr-root.qr-auto { ${DARK} }
-}
+.qr-root.qr-dark { ${DARK} }
 .qr-root *, .qr-root *::before, .qr-root *::after { box-sizing: border-box; }
 .qr-root img { max-width: 100%; display: block; }
 .qr-root :where(a) { color: inherit; text-decoration: none; }

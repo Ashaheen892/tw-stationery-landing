@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, drop, choice, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, drop, choice, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(5445616, 1000),
@@ -26,23 +26,6 @@ const PAPER = [["lined", "مسطّر"], ["dotted", "منقّط"], ["grid", "مر
 const paperKind = (v) => drop("kind", "نوع الورق", PAPER, v);
 
 const components = [
-  {
-    title: "رأس الدفتر",
-    icon: "sicon-store",
-    name: "notebook-bar",
-    props: { "min-height": "98px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 104×128 بكسل. تظهر كبطاقة مائلة بظل. تظهر بحجم ٢٦×٣٢ بكسل.",
-      bars: [
-        ["اسمك على غلاف الدفتر مجاناً", "Your name on the cover, free", "image", "", IMG.thumb, "right"],
-        ["قائمة المدرسة جاهزة لكل صف", "Ready school lists for every grade", "icon", "sicon-list", "", "still"],
-        ["شحن مجاني فوق ١٥٠ ر.س", "Free shipping over SAR 150", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["دفتر", "Daftar"], mark: ["قرطاسية تحب أن تكتب بها", "stationery you want to write with"],
-      links: [[["الغلاف", "Cover"], "#name"], [["الورق", "Paper"], "#paper"], [["الأقلام", "Pens"], "#ink"], [["المدرسة", "School"], "#school"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط فايبز اليدوي للعناوين وفسطاط للنص.",
-    }),
-  },
   {
     title: "واجهة الدفتر",
     icon: "sicon-image",
@@ -187,10 +170,10 @@ const components = [
     props: { "min-height": "560px" },
     fields: reelsFields({ kicker: ["على اللوحة", "Pinned up"], title: ["مقاطع من مكاتب عملائنا", "Clips from our customers' desks"], text: ["", ""],
       items: [
-        ["https://videos.pexels.com/video-files/5191394/5191394-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5191394/pexels-photo-5191394.jpeg?auto=compress&cs=tinysrgb&w=600", ["أول صفحة", "The first page"], ["دفتر مسطّر", "Lined notebook"], ["اختر الورق", "Pick the paper"], "#paper"],
+        ["https://videos.pexels.com/video-files/5191394/5191394-sd_506_960_25fps.mp4", "https://images.pexels.com/photos/5445616/pexels-photo-5445616.jpeg?auto=compress&cs=tinysrgb&w=1000", ["أول صفحة", "The first page"], ["دفتر مسطّر", "Lined notebook"], ["اختر الورق", "Pick the paper"], "#paper"],
         ["https://videos.pexels.com/video-files/6143546/6143546-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/6143546/pexels-photo-6143546.jpeg?auto=compress&cs=tinysrgb&w=600", ["تجربة القلم", "Testing the pen"], ["حبر ٠٫٥ ملم", "0.5 mm ink"], ["الأقلام", "Pens"], "#ink"],
         ["https://videos.pexels.com/video-files/6186809/6186809-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6186809/pexels-photo-6186809.jpeg?auto=compress&cs=tinysrgb&w=600", ["مخطط الأسبوع", "The weekly plan"], ["ورق منقّط", "Dotted paper"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/6929080/6929080-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6929080/pexels-photo-6929080.jpeg?auto=compress&cs=tinysrgb&w=600", ["ملاحظات المذاكرة", "Study notes"], ["قائمة المدرسة", "School list"], ["القائمة", "The list"], "#school"],
+        ["https://videos.pexels.com/video-files/6929080/6929080-sd_360_640_30fps.mp4", "https://images.pexels.com/photos/27608025/pexels-photo-27608025.jpeg?auto=compress&cs=tinysrgb&w=600", ["ملاحظات المذاكرة", "Study notes"], ["قائمة المدرسة", "School list"], ["القائمة", "The list"], "#school"],
       ] }),
   },
   {
@@ -268,30 +251,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["لا تنسَ!", "Don't forget!"], title: ["خصم العودة للمدارس", "Back-to-school discount"], text: ["الصق الكود عند الدفع على أي قائمة مدرسية أو صندوق.", "Paste the code at checkout on any school list or box."], percent: ["٢٥٪", "25%"], code: "SCHOOL25", note: ["حتى نهاية الأسبوع الأول من الدراسة.", "Until the end of the first school week."], button: ["جهّز القائمة", "Build the list"], image: IMG.flat2 }),
   },
-  {
-    title: "فوتر الدفتر",
-    icon: "sicon-store",
-    name: "notebook-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["اسمك على الغلاف مجاناً — شحن مجاني فوق ١٥٠ ر.س", "Free name on the cover — free shipping over SAR 150"],
-      brand: ["دفتر", "Daftar"], mark: ["قرطاسية تحب أن تكتب بها", "stationery you want to write with"],
-      about: ["متجر سعودي للقرطاسية والدفاتر والأقلام، نختار الورق بعناية ونطبع اسمك على الغلاف.", "A Saudi stationery store. We choose paper with care and print your name on the cover."],
-      payBg: "#ffffff", payInk: "#22223b", payAccent: "#e63946",
-      col1Title: ["المتجر", "Shop"],
-      col1: [[["الغلاف باسمك", "Named cover"], "#name"], [["أنواع الورق", "Paper types"], "#paper"], [["الأقلام", "Pens"], "#ink"]],
-      col2: [[["قائمة المدرسة", "School list"], "#school"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ دفتر. جميع الحقوق محفوظة.", "© 2026 Daftar. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن طلبي", "Hello, I have a question about my order"],
-      waBg: "#c9f2c7", waInk: "#22223b", topBg: "#ffc9d6", topInk: "#22223b",
-    }),
-  },
 ];
 
-const tail = ["desk-stats", "paper-mills", "desk-partners", "desk-help", "desk-offer", "notebook-footer"];
+const tail = ["desk-stats", "paper-mills", "desk-partners", "desk-help", "desk-offer"];
 const templates = [
-  { name: "daftar", is_default: true, primary_color: "#e63946", order: ["notebook-bar", "desk-hero", "cover-name", "paper-types", "ink-swatches", "school-list", "kit-unbox", "sticky-reviews", "desk-reels", "desk-faq", ...tail] },
-  { name: "qalam", is_default: false, primary_color: "#2b6cb0", order: ["notebook-bar", "desk-hero", "school-list", "kit-unbox", "sticky-reviews", "desk-reels", "desk-faq", ...tail] },
+  { name: "daftar", is_default: true, primary_color: "#e63946", order: ["desk-hero", "cover-name", "paper-types", "ink-swatches", "school-list", "kit-unbox", "sticky-reviews", "desk-reels", "desk-faq", ...tail] },
+  { name: "qalam", is_default: false, primary_color: "#2b6cb0", order: ["desk-hero", "school-list", "kit-unbox", "sticky-reviews", "desk-reels", "desk-faq", ...tail] },
 ];
 
 writeBundle({
